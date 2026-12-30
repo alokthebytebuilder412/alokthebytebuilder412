@@ -73,7 +73,7 @@ Currently, I'm working as a **Software Engineering Trainee**, gaining hands-on e
 ## 📊 GitHub Statistics
 
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alokthebytebuilder412&theme=dark&hide_border=false&v=2)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=alokthebytebuilder412&theme=dark&hide_border=false)
 
 
 
